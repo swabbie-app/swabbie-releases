@@ -369,6 +369,7 @@ footer .lang-list a[aria-current] { color: var(--text); }
 .plan-price .amount { font-size: 30px; font-weight: 800; letter-spacing: -.03em; line-height: 1.06; }
 .plan-price .badge { font-size: 14px; font-weight: 600; color: var(--muted); }
 .plan-note { margin: 0; font-size: 14px; color: var(--muted); }
+.plan-note.tight { margin-bottom: -16px; }   /* приписка и строка с обеими ценами — через 6px, как цена и приписка (F-007) */
 .plan-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .plan-items li { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; }
 .plan-items svg { width: 20px; height: 20px; flex: none; color: var(--blue); margin-top: 2px; }
@@ -616,8 +617,9 @@ a.more { font-weight: 600; }
       </div>
       <div class="plan plan-full reveal">
         <h3>{{pricing.full.name}}</h3>
-        <div class="plan-price"><span class="amount grad">{{pricing.full.price}}</span><span class="badge">{{pricing.full.no_subscription}}</span></div>
-        <p class="plan-note">{{pricing.full.price_note}}</p>
+        <div class="plan-price"><span class="amount grad js-price"{{#if price_eur}} data-eur="{{price_eur}}"{{/if}}>{{pricing.full.price}}</span><span class="badge">{{pricing.full.no_subscription}}</span></div>
+        {{#if price_both_usd}}<p class="plan-note tight">{{pricing.full.price_note}}</p>
+        <p class="plan-note js-price-both" data-eur="{{price_both_eur}}">{{price_both_usd}}</p>{{else}}<p class="plan-note">{{pricing.full.price_note}}</p>{{/if}}
         <ul class="plan-items">{{#each pricing.full.items}}<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>{{.}}</span></li>{{/each}}</ul>
         <div class="plan-action"><a class="btn btn-primary" href="{{purchase_url}}">{{pricing.full.buy}}</a><p>{{pricing.full.devices}}</p></div>
       </div>
@@ -791,6 +793,34 @@ a.more { font-weight: 600; }
   addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
   $$(".js-year").forEach((e) => (e.textContent = new Date().getFullYear()));
   const num = new Intl.NumberFormat(L);
+
+  // Цена в валюте места оплаты (F-007). Валюту на оплате выбирает Stripe по IP; сайт угадывает её без внешних запросов
+  // тем же правилом, что приложение (PriceGuess): часовой пояс зоны евро → EUR; пояс общий для стран с разными
+  // валютами или пустой (UTC — Tor, защита от отпечатков) → регион из языков браузера; иначе USD. В HTML — USD.
+  const EURO_TZ = new Set(["Europe/Amsterdam", "Europe/Andorra", "Europe/Athens", "Europe/Berlin", "Europe/Bratislava",
+    "Europe/Brussels", "Europe/Busingen", "Europe/Dublin", "Europe/Helsinki", "Europe/Lisbon", "Europe/Ljubljana",
+    "Europe/Luxembourg", "Europe/Madrid", "Europe/Malta", "Europe/Mariehamn", "Europe/Monaco", "Europe/Paris",
+    "Europe/Podgorica", "Europe/Riga", "Europe/Rome", "Europe/San_Marino", "Europe/Sofia", "Europe/Tallinn",
+    "Europe/Vatican", "Europe/Vienna", "Europe/Vilnius", "Europe/Zagreb", "Asia/Nicosia", "Asia/Famagusta",
+    "Atlantic/Azores", "Atlantic/Madeira", "Atlantic/Canary", "Africa/Ceuta", "Indian/Reunion", "Indian/Mayotte",
+    "America/Martinique", "America/Guadeloupe", "America/Cayenne", "America/St_Barthelemy", "America/Marigot",
+    "America/Miquelon"]);
+  const SHARED_TZ = new Set(["Europe/Belgrade"]);
+  const EURO_REGIONS = new Set(["AT", "BE", "BG", "HR", "CY", "EE", "FI", "FR", "DE", "GR", "IE", "IT", "LV", "LT", "LU",
+    "MT", "NL", "PT", "SK", "SI", "ES", "AD", "MC", "SM", "VA", "ME", "XK", "AX", "RE", "GP", "MQ", "GF", "YT", "BL", "MF", "PM"]);
+  const region = (tag) => {
+    try { return new Intl.Locale(tag).region || ""; } catch (e) { return ""; }
+  };
+  const guessCurrency = () => {
+    let tz = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { /* старый браузер */ }
+    if (EURO_TZ.has(tz)) return "EUR";
+    const empty = !tz || tz === "UTC" || tz === "GMT" || tz.startsWith("Etc/");
+    if (!empty && !SHARED_TZ.has(tz)) return "USD";
+    const r = (navigator.languages || [navigator.language]).map(region).find(Boolean);
+    return r && EURO_REGIONS.has(r.toUpperCase()) ? "EUR" : "USD";
+  };
+  if (guessCurrency() === "EUR") $$(".js-price, .js-price-both").forEach((e) => { if (e.dataset.eur) e.textContent = e.dataset.eur; });
 
   // Переключатель языка: язык браузера — первым, остальные — по числу носителей (как в приложении);
   // рядом с самоназванием — название на языке страницы. Выбор запоминается для корня сайта.

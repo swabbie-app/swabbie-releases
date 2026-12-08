@@ -100,7 +100,9 @@
     "full": {
       "name": "Swabbie",
       "price": "$9.99",
-      "price_note": "One-time · taxes included · in your currency at checkout",
+      "price_eur": "€9.99",
+      "price_note": "One-time · taxes included",
+      "price_both": "{first} or {second}, depending on where you pay from",
       "items": ["Everything in Lite", "Warnings before the disk fills up", "App details: processes, memory, network", "Clear caches from the low-space warning", "Remove apps with their leftovers", "Every new feature in Swabbie 2"],
       "devices": "Works on all your Macs with one Apple Account",
       "buy": "Buy Swabbie",

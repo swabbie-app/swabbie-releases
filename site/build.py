@@ -20,6 +20,9 @@ BASE_URL = "https://swabbie.app/"
 # RevenueCat; боевую ссылку подставляют при включении продаж (F-003, часть F). Сервис оплаты возвращает на
 # {BASE_URL}thanks/ с параметрами redeem_url и app_user_id.
 PURCHASE_URL = "https://pay.rev.cat/fziiqraefyujtzus/"                # боевая ссылка (предложение «live»), F-002
+# Сразу Stripe Checkout, без страницы RevenueCat с ценой в основной валюте (USD): валюту на оплате выбирает Stripe по месту
+# оплаты, поэтому промежуточная страница с «$9.99» сбивала бы покупателя из зоны евро (F-007, проверено в песочнице).
+PURCHASE_QUERY = "?package_id=%24rc_lifetime"
 # Страницы одного языка: путь внутри /<язык>/ и признак для шаблона. thanks/ поисковикам не показываем.
 PAGES = [("", "page_home"), ("thanks/", "page_thanks"), ("activate/", "page_activate"),
          ("privacy/", "page_privacy"), ("terms/", "page_terms")]          # privacy, terms — F-002
@@ -312,6 +315,18 @@ def download_url():
     return el.get("url") if el is not None else None
 
 
+def price_both(data):
+    """Строка с обеими ценами под припиской (F-007): `price_both_usd` — первой доллары (по умолчанию в HTML, как без
+    скрипта), `price_both_eur` — первым евро; скрипт страницы выбирает по догадке о месте оплаты. У языка без
+    `price_eur` / `price_both` (до переводов) строки нет — показывается только `price`."""
+    full = data["pricing"]["full"]
+    if not full.get("price_eur") or not full.get("price_both"):
+        return {"price_both_usd": "", "price_both_eur": "", "price_eur": ""}
+    both = lambda first, second: full["price_both"].replace("{first}", first).replace("{second}", second)
+    return {"price_both_usd": both(full["price"], full["price_eur"]), "price_both_eur": both(full["price_eur"], full["price"]),
+            "price_eur": full["price_eur"]}
+
+
 def page_context(code, data, built, errs, path="", flag="page_home"):
     shots = {k: screenshot(code, k, v["alt"], errs, f"content.{code}.json: screenshots.{k}")
              for k, v in data["screenshots"].items()}
@@ -329,7 +344,8 @@ def page_context(code, data, built, errs, path="", flag="page_home"):
         **data, "shots": shots, "langs": langs, "current_name": names[code][0],
         "og_locale": names[code][1], "url": f"{BASE_URL}{code}/{path}", "base_url": BASE_URL,
         "alternates": alternates, "root": root, "page_path": path, "page_title": title,
-        "home_href": "#top" if flag == "page_home" else f"{root}{code}/", "purchase_url": PURCHASE_URL,
+        "home_href": "#top" if flag == "page_home" else f"{root}{code}/", "purchase_url": PURCHASE_URL + PURCHASE_QUERY,
+        **price_both(data),
         "download_url": DOWNLOAD_URL,
         **{f: f == flag for _, f in PAGES},
         "script_json": json.dumps(script, ensure_ascii=False).replace("</", "<\\/"),

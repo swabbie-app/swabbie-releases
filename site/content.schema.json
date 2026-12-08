@@ -169,13 +169,13 @@
         "full": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["name", "price", "price_note", "items", "devices", "buy", "no_subscription"],
+          "required": ["name", "price", "price_eur", "price_note", "price_both", "items", "devices", "buy", "no_subscription"],
           "properties": {
             "name": { "$ref": "#/$defs/short" },
             "price": { "$ref": "#/$defs/short" },
-            "price_eur": { "$ref": "#/$defs/short", "description": "Та же цена в евро, в записи языка (9,99 €). F-007: крупная цена, когда сайт угадал оплату из зоны евро. Пока переводов нет — необязательное (без него язык показывает только price)." },
+            "price_eur": { "$ref": "#/$defs/short", "description": "Та же цена в евро, в записи языка (9,99 €). F-007: крупная цена, когда сайт угадал оплату из зоны евро." },
             "price_note": { "$ref": "#/$defs/text" },
-            "price_both": { "$ref": "#/$defs/text", "description": "Строка с обеими ценами под припиской: {first} — цена по догадке, {second} — другая; подстановки не переводят. F-007. Пока переводов нет — необязательное." },
+            "price_both": { "$ref": "#/$defs/text", "description": "Строка с обеими ценами под припиской: {first} — цена по догадке, {second} — другая; подстановки не переводят. F-007." },
             "items": { "type": "array", "minItems": 6, "maxItems": 6, "items": { "$ref": "#/$defs/short" } },
             "devices": { "$ref": "#/$defs/text" },
             "buy": { "$ref": "#/$defs/short" },

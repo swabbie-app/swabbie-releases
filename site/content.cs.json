@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "9,99 USD",
-        "price_note": "Jednorázově · včetně daní · ve vaší měně při platbě",
+        "price_eur": "9,99 €",
+        "price_note": "Jednorázově · včetně daní",
+        "price_both": "{first} nebo {second} podle toho, odkud platíte",
         "items": [
           "Vše z Lite",
           "Upozornění dřív, než se disk zaplní",

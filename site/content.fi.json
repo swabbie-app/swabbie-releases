@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "9,99 USD",
-        "price_note": "Kertamaksu · sisältää verot · omassa valuutassasi maksaessa",
+        "price_eur": "9,99 €",
+        "price_note": "Kertamaksu · sisältää verot",
+        "price_both": "{first} tai {second} sen mukaan, mistä maksat",
         "items": [
           "Kaikki Liten ominaisuudet",
           "Varoitukset ennen kuin levy täyttyy",

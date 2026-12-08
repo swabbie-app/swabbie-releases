@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "9,99 USD",
-        "price_note": "Engångsköp · inklusive skatt · i din valuta i kassan",
+        "price_eur": "9,99 €",
+        "price_note": "Engångsköp · inklusive skatt",
+        "price_both": "{first} eller {second}, beroende på var du betalar från",
         "items": [
           "Allt i Lite",
           "Varningar innan disken blir full",

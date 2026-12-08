@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "USD 9,99",
-        "price_note": "Engangsbeløp · inkl. avgifter · i din valuta ved betaling",
+        "price_eur": "€ 9,99",
+        "price_note": "Engangsbeløp · inkl. avgifter",
+        "price_both": "{first} eller {second}, avhengig av hvor du betaler fra",
         "items": [
           "Alt i Lite",
           "Varsler før disken blir full",

@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "US$ 9,99",
-        "price_note": "Pagamento único · impostos incluídos · na sua moeda no pagamento",
+        "price_eur": "€ 9,99",
+        "price_note": "Pagamento único · impostos incluídos",
+        "price_both": "{first} ou {second}, dependendo de onde você paga",
         "items": [
           "Tudo do Lite",
           "Avisos antes de o disco encher",

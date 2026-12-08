@@ -617,9 +617,9 @@ a.more { font-weight: 600; }
       </div>
       <div class="plan plan-full reveal">
         <h3>{{pricing.full.name}}</h3>
-        <div class="plan-price"><span class="amount grad js-price"{{#if price_eur}} data-eur="{{price_eur}}"{{/if}}>{{pricing.full.price}}</span><span class="badge">{{pricing.full.no_subscription}}</span></div>
-        {{#if price_both_usd}}<p class="plan-note tight">{{pricing.full.price_note}}</p>
-        <p class="plan-note js-price-both" data-eur="{{price_both_eur}}">{{price_both_usd}}</p>{{else}}<p class="plan-note">{{pricing.full.price_note}}</p>{{/if}}
+        <div class="plan-price"><span class="amount grad js-price" data-eur="{{price_eur}}">{{pricing.full.price}}</span><span class="badge">{{pricing.full.no_subscription}}</span></div>
+        <p class="plan-note tight">{{pricing.full.price_note}}</p>
+        <p class="plan-note js-price-both" data-eur="{{price_both_eur}}">{{price_both_usd}}</p>
         <ul class="plan-items">{{#each pricing.full.items}}<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>{{.}}</span></li>{{/each}}</ul>
         <div class="plan-action"><a class="btn btn-primary" href="{{purchase_url}}">{{pricing.full.buy}}</a><p>{{pricing.full.devices}}</p></div>
       </div>

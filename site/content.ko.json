@@ -145,7 +145,9 @@
       "full": {
         "name": "Swabbie",
         "price": "US$9.99",
-        "price_note": "일회성 결제 · 세금 포함 · 결제 시 사용자의 통화로 표시",
+        "price_eur": "€9.99",
+        "price_note": "일회성 결제 · 세금 포함",
+        "price_both": "{first} 또는 {second}(결제하는 지역에 따라 다름)",
         "items": [
           "Lite의 모든 기능",
           "디스크가 가득 차기 전에 경고",

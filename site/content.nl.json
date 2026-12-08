@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "US$ 9,99",
-        "price_note": "Eenmalig · inclusief belasting · in je eigen valuta bij het afrekenen",
+        "price_eur": "€ 9,99",
+        "price_note": "Eenmalig · inclusief belasting",
+        "price_both": "{first} of {second}, afhankelijk van waar je vandaan betaalt",
         "items": [
           "Alles van Lite",
           "Waarschuwingen voordat de schijf vol raakt",

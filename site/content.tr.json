@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "9,99 $",
-        "price_note": "Tek seferlik · vergiler dahil · ödemede kendi para biriminizde",
+        "price_eur": "9,99 €",
+        "price_note": "Tek seferlik · vergiler dahil",
+        "price_both": "{first} veya {second}, ödeme yaptığınız yere göre",
         "items": [
           "Lite’taki her şey",
           "Disk dolmadan önce uyarılar",

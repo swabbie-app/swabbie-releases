@@ -317,11 +317,8 @@ def download_url():
 
 def price_both(data):
     """Строка с обеими ценами под припиской (F-007): `price_both_usd` — первой доллары (по умолчанию в HTML, как без
-    скрипта), `price_both_eur` — первым евро; скрипт страницы выбирает по догадке о месте оплаты. У языка без
-    `price_eur` / `price_both` (до переводов) строки нет — показывается только `price`."""
+    скрипта), `price_both_eur` — первым евро; скрипт страницы выбирает по догадке о месте оплаты."""
     full = data["pricing"]["full"]
-    if not full.get("price_eur") or not full.get("price_both"):
-        return {"price_both_usd": "", "price_both_eur": "", "price_eur": ""}
     both = lambda first, second: full["price_both"].replace("{first}", first).replace("{second}", second)
     return {"price_both_usd": both(full["price"], full["price_eur"]), "price_both_eur": both(full["price_eur"], full["price"]),
             "price_eur": full["price_eur"]}

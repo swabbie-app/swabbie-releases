@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "9,99 US$",
-        "price_note": "Một lần · đã gồm thuế · theo đơn vị tiền tệ của bạn khi thanh toán",
+        "price_eur": "9,99 €",
+        "price_note": "Một lần · đã gồm thuế",
+        "price_both": "{first} hoặc {second}, tùy theo nơi bạn thanh toán",
         "items": [
           "Mọi thứ của Lite",
           "Cảnh báo trước khi ổ đĩa đầy",

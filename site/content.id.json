@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "US$9,99",
-        "price_note": "Sekali bayar · termasuk pajak · dalam mata uang Anda saat pembayaran",
+        "price_eur": "€9,99",
+        "price_note": "Sekali bayar · termasuk pajak",
+        "price_both": "{first} atau {second}, tergantung dari mana Anda membayar",
         "items": [
           "Semua yang ada di Lite",
           "Peringatan sebelum disk penuh",

@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "9,99 USD",
-        "price_note": "Jednorazowo · podatki wliczone · w Twojej walucie przy płatności",
+        "price_eur": "9,99 €",
+        "price_note": "Jednorazowo · podatki wliczone",
+        "price_both": "{first} lub {second}, w zależności od tego, skąd płacisz",
         "items": [
           "Wszystko z Lite",
           "Ostrzeżenia, zanim dysk się zapełni",

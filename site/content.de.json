@@ -104,7 +104,9 @@
       "full": {
         "name": "Swabbie",
         "price": "9,99 $",
-        "price_note": "Einmalig · inkl. Steuern · in deiner Währung beim Bezahlen",
+        "price_eur": "9,99 €",
+        "price_note": "Einmalig · inkl. Steuern",
+        "price_both": "{first} oder {second}, je nachdem, von wo aus du bezahlst",
         "items": [
           "Alles aus Lite",
           "Warnungen, bevor das Volume voll ist",

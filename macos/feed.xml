@@ -7,6 +7,184 @@
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
+      <title>Swabbie 2.3.3</title>
+      <pubDate>Tue, 08 Dec 2026 15:05:17 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>2.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>New</h3>
+<ul>
+<li><b>See the price in euros or US dollars.</b> Settings → License now shows €9.99 or $9.99, depending on where you pay from — the price you're most likely to pay comes first. Buy Swabbie opens checkout right away.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>以欧元或美元查看价格。</b>“设置”→“License”现在会根据你付款的地点显示 €9.99 或 US$9.99，你最可能支付的价格排在前面。“购买 Swabbie”会直接打开付款页面。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>नया क्या है</h3>
+<ul>
+<li><b>कीमत यूरो या अमेरिकी डॉलर में देखें।</b> सेटिंग्ज़ → License अब €9.99 या $9.99 दिखाता है, इस पर निर्भर करता है कि आप कहाँ से भुगतान करते हैं — जो कीमत आप सबसे संभावित रूप से चुकाएँगे, वह पहले आती है। «Swabbie ख़रीदें» सीधे भुगतान पेज खोलता है।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Novedades</h3>
+<ul>
+<li><b>Consulta el precio en euros o en dólares estadounidenses.</b> Ajustes → License ahora muestra 9,99 € o 9,99 US$, según desde dónde pagues; primero aparece el precio que probablemente pagarás. «Comprar Swabbie» abre el pago directamente.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li><b>Le prix en euros ou en dollars américains.</b> Réglages → License affiche désormais 9,99 € ou 9,99 $, selon l’endroit d’où vous payez — le prix que vous paierez le plus probablement apparaît en premier. « Acheter Swabbie » ouvre directement le paiement.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>নতুন কী</h3>
+<ul>
+<li><b>দাম দেখুন ইউরো বা মার্কিন ডলারে।</b> সেটিংস → License এখন €9.99 বা US$9.99 দেখায়, কোথা থেকে পেমেন্ট করছেন তার উপর নির্ভর করে — যে দাম আপনি সম্ভবত দেবেন, সেটি আগে থাকে। «Swabbie কিনুন» সরাসরি পেমেন্ট পেজ খোলে।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Novidades</h3>
+<ul>
+<li><b>Veja o preço em euros ou em dólares americanos.</b> Ajustes → License agora mostra € 9,99 ou US$ 9,99, dependendo de onde você paga — o preço que você provavelmente vai pagar aparece primeiro. “Comprar o Swabbie” abre o pagamento direto.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Новое</h3>
+<ul>
+<li><b>Цена в евро или в долларах США.</b> Настройки → License теперь показывают 9,99 € или 9,99 $ — в зависимости от того, откуда вы платите; первой идёт цена, которую вы, скорее всего, заплатите. «Купить Swabbie» сразу открывает страницу оплаты.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Yang baru</h3>
+<ul>
+<li><b>Lihat harga dalam euro atau dolar AS.</b> Pengaturan → License kini menampilkan €9,99 atau US$9,99, tergantung dari mana Anda membayar — harga yang paling mungkin Anda bayar tampil lebih dulu. «Beli Swabbie» langsung membuka halaman pembayaran.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li><b>Der Preis in Euro oder US-Dollar.</b> Einstellungen → License zeigt jetzt 9,99 € oder 9,99 $, je nachdem, von wo aus du bezahlst – der Preis, den du am wahrscheinlichsten zahlst, steht vorn. „Swabbie kaufen“ öffnet direkt die Bezahlseite.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>新機能</h3>
+<ul>
+<li><b>価格をユーロまたは米ドルで確認できます。</b>「設定」→「License」に、お支払いの地域に応じて€9.99または$9.99が表示されるようになりました。お支払いになる可能性が高い価格が先に表示されます。「Swabbieを購入」で支払いページがすぐに開きます。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>नवीन काय</h3>
+<ul>
+<li><b>किंमत युरो किंवा अमेरिकन डॉलरमध्ये पाहा.</b> सेटिंग्ज → License आता €9.99 किंवा $9.99 दाखवते, तुम्ही कुठून पैसे भरता त्यानुसार — तुम्ही बहुधा जी किंमत भराल ती आधी दिसते. «Swabbie विकत घ्या» थेट पेमेंट पेज उघडते.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Có gì mới</h3>
+<ul>
+<li><b>Xem giá bằng euro hoặc đô la Mỹ.</b> Cài đặt → License giờ hiển thị 9,99 € hoặc 9,99 US$, tùy theo nơi bạn thanh toán — mức giá bạn nhiều khả năng sẽ trả được hiển thị trước. «Mua Swabbie» mở ngay trang thanh toán.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>కొత్తవి</h3>
+<ul>
+<li><b>ధరను యూరోలలో లేదా US డాలర్లలో చూడండి.</b> సెట్టింగ్‌లు → License ఇప్పుడు €9.99 లేదా $9.99 చూపిస్తుంది, మీరు ఎక్కడి నుండి చెల్లిస్తారనే దానిపై ఆధారపడి — మీరు ఎక్కువగా చెల్లించే అవకాశం ఉన్న ధర ముందు ఉంటుంది. «Swabbie కొనండి» నేరుగా చెల్లింపు పేజీని తెరుస్తుంది.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>Yenilikler</h3>
+<ul>
+<li><b>Fiyatı avro veya ABD doları olarak görün.</b> Ayarlar → License artık ödeme yaptığınız yere göre 9,99 € veya 9,99 $ gösteriyor; büyük olasılıkla ödeyeceğiniz fiyat önce geliyor. “Swabbie’yi Satın Al” ödeme sayfasını doğrudan açar.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>புதியவை</h3>
+<ul>
+<li><b>விலையை யூரோ அல்லது அமெரிக்க டாலரில் பாருங்கள்.</b> அமைப்புகள் → License இப்போது €9.99 அல்லது $9.99 காட்டுகிறது, நீங்கள் எங்கிருந்து பணம் செலுத்துகிறீர்கள் என்பதைப் பொறுத்து — நீங்கள் பெரும்பாலும் செலுத்தும் விலை முதலில் வரும். «Swabbie வாங்கு» நேரடியாகப் பணம் செலுத்தும் பக்கத்தைத் திறக்கும்.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>以歐元或美元查看價格。</b>「設定」→「License」現在會依你付款的地點顯示 €9.99 或 US$9.99，你最可能支付的價格排在前面。「購買 Swabbie」會直接開啟付款頁面。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>새로운 기능</h3>
+<ul>
+<li><b>가격을 유로 또는 미국 달러로 확인하세요.</b> 이제 설정 → License에 결제하는 지역에 따라 €9.99 또는 US$9.99가 표시되며, 실제로 결제할 가능성이 높은 가격이 먼저 나옵니다. 'Swabbie 구입'을 누르면 바로 결제 페이지가 열립니다.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Novità</h3>
+<ul>
+<li><b>Il prezzo in euro o in dollari USA.</b> Impostazioni → License ora mostra 9,99 € o 9,99 USD, a seconda di dove paghi: per primo compare il prezzo che probabilmente pagherai. «Acquista Swabbie» apre subito il pagamento.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>มีอะไรใหม่</h3>
+<ul>
+<li><b>ดูราคาเป็นยูโรหรือดอลลาร์สหรัฐ</b> การตั้งค่า → License จะแสดง €9.99 หรือ US$9.99 ขึ้นอยู่กับว่าคุณชำระเงินจากที่ใด โดยราคาที่คุณน่าจะต้องจ่ายจะแสดงก่อน «ซื้อ Swabbie» จะเปิดหน้าชำระเงินทันที</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Nowości</h3>
+<ul>
+<li><b>Cena w euro lub dolarach amerykańskich.</b> Ustawienia → License pokazują teraz 9,99 € lub 9,99 USD, w zależności od tego, skąd płacisz — najpierw ta cena, którą najpewniej zapłacisz. „Kup Swabbie” od razu otwiera płatność.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Нове</h3>
+<ul>
+<li><b>Ціна в євро або в доларах США.</b> Налаштування → License тепер показують 9,99 € або 9,99 $ — залежно від того, звідки ви платите; першою йде ціна, яку ви, найімовірніше, заплатите. «Купити Swabbie» одразу відкриває сторінку оплати.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Nieuw</h3>
+<ul>
+<li><b>Zie de prijs in euro of Amerikaanse dollar.</b> Instellingen → License toont nu € 9,99 of US$ 9,99, afhankelijk van waar je vandaan betaalt — de prijs die je waarschijnlijk betaalt, staat voorop. ‘Koop Swabbie’ opent meteen de betaalpagina.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Se priset i euro eller amerikanska dollar.</b> Inställningar → License visar nu 9,99 € eller 9,99 USD, beroende på var du betalar från – det pris du troligast betalar kommer först. ”Köp Swabbie” öppnar kassan direkt.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Novinky</h3>
+<ul>
+<li><b>Cena v eurech nebo amerických dolarech.</b> Nastavení → License teď ukazuje 9,99 € nebo 9,99 USD podle toho, odkud platíte – jako první je cena, kterou nejspíš zaplatíte. „Koupit Swabbie“ rovnou otevře platbu.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Nyt</h3>
+<ul>
+<li><b>Se prisen i euro eller amerikanske dollar.</b> Indstillinger → License viser nu 9,99 € eller 9,99 USD, afhængigt af hvor du betaler fra – den pris, du sandsynligvis betaler, står først. “Køb Swabbie” åbner betalingen med det samme.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Uutta</h3>
+<ul>
+<li><b>Hinta euroina tai Yhdysvaltain dollareina.</b> Asetukset → License näyttää nyt 9,99 € tai 9,99 USD sen mukaan, mistä maksat – todennäköisimmin maksamasi hinta on ensin. ”Osta Swabbie” avaa maksun heti.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Se prisen i euro eller amerikanske dollar.</b> Innstillinger → License viser nå € 9,99 eller USD 9,99, avhengig av hvor du betaler fra – prisen du mest sannsynlig betaler, står først. «Kjøp Swabbie» åpner betalingen med en gang.</li>
+</ul>
+      ]]></description>
+      <swabbie:dmg url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.3/Swabbie-2.3.3.dmg" length="14868112"/>
+      <enclosure url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.3/Swabbie-2.3.3.zip" length="13938536" type="application/octet-stream"
+                 sparkle:edSignature="8rvpotz/Hc0SJW/GDXJOVEMotVCIpIQcgO5E8Hy4Hqf09cGdaETEuaCo+GPvz4Voxte27UdRZHi0FvY2nWuwDw=="/>
+    </item>
+    <item>
       <title>Swabbie 2.3.2</title>
       <pubDate>Tue, 08 Dec 2026 10:45:59 GMT</pubDate>
       <sparkle:version>11</sparkle:version>

@@ -7,6 +7,184 @@
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
+      <title>Swabbie 2.3.2</title>
+      <pubDate>Tue, 08 Dec 2026 10:45:59 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>New</h3>
+<ul>
+<li><b>See what the full Swabbie adds, right in Settings.</b> During the trial, Settings → License shows how many days are left and, in one click, what stays with you after you buy: a lifetime license with no subscription, warnings when space runs low, app details, cache cleanup from the warning and removing unused apps.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>在“设置”中直接了解完整版 Swabbie 带来什么。</b> 试用期间，“设置”→“License”会显示还剩几天，点一下即可看到购买后永久保留的内容：无需订阅的终身许可、空间不足警告、App 详细信息、从警告中清除缓存以及移除不用的 App。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>नया क्या है</h3>
+<ul>
+<li><b>सेटिंग्ज़ में ही देखें कि फ़ुल Swabbie क्या जोड़ता है।</b> ट्रायल के दौरान सेटिंग्ज़ → License दिखाता है कि कितने दिन बाक़ी हैं, और एक क्लिक में यह कि ख़रीदने के बाद आपके पास क्या रहेगा: बिना सब्सक्रिप्शन का लाइफ़टाइम लाइसेंस, कम जगह की चेतावनियाँ, ऐप का विवरण, चेतावनी से कैश साफ़ करना और इस्तेमाल न होने वाले ऐप हटाना।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Novedades</h3>
+<ul>
+<li><b>Mira lo que añade el Swabbie completo, directamente en Ajustes.</b> Durante la prueba, Ajustes → License muestra cuántos días quedan y, con un clic, lo que conservas al comprar: una licencia de por vida sin suscripción, avisos de poco espacio, detalles de apps, limpieza de cachés desde el aviso y eliminación de apps sin usar.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li><b>Découvrez ce qu’apporte le Swabbie complet, directement dans les Réglages.</b> Pendant l’essai, Réglages → License indique le nombre de jours restants et, en un clic, ce que vous gardez après l’achat : une licence à vie sans abonnement, les alertes d’espace faible, les détails des apps, le vidage des caches depuis l’alerte et la suppression des apps inutilisées.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>নতুন কী</h3>
+<ul>
+<li><b>ফুল Swabbie কী যোগ করে, সেটিংসেই দেখুন।</b> ট্রায়ালের সময় সেটিংস → License দেখায় আর কত দিন বাকি, আর এক ক্লিকে — কেনার পর কী আপনার থাকবে: সাবস্ক্রিপশন ছাড়া লাইফটাইম লাইসেন্স, কম জায়গার সতর্কবার্তা, অ্যাপের বিবরণ, সতর্কবার্তা থেকেই ক্যাশে পরিষ্কার আর অব্যবহৃত অ্যাপ সরানো।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Novidades</h3>
+<ul>
+<li><b>Veja o que o Swabbie completo traz, direto nos Ajustes.</b> Durante o teste, Ajustes → License mostra quantos dias faltam e, com um clique, o que fica com você depois da compra: uma licença vitalícia sem assinatura, avisos de pouco espaço, detalhes dos apps, limpeza de caches pelo aviso e remoção de apps sem uso.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Новое</h3>
+<ul>
+<li><b>Что даёт полная версия Swabbie — прямо в Настройках.</b> В пробный период Настройки → License показывают, сколько дней осталось, и в один щелчок — что останется у вас после покупки: пожизненная лицензия без подписки, предупреждения о нехватке места, подробности о программах, очистка кэшей из предупреждения и удаление ненужных программ.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Yang baru</h3>
+<ul>
+<li><b>Lihat apa yang ditambahkan Swabbie lengkap, langsung di Pengaturan.</b> Selama masa uji coba, Pengaturan → License menunjukkan sisa hari dan, dengan satu klik, apa yang tetap Anda miliki setelah membeli: lisensi seumur hidup tanpa langganan, peringatan ruang hampir penuh, detail app, pembersihan cache dari peringatan, dan penghapusan app yang tidak dipakai.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li><b>Sieh direkt in den Einstellungen, was das volle Swabbie bietet.</b> Während des Testzeitraums zeigt Einstellungen → License, wie viele Tage noch bleiben – und mit einem Klick, was dir nach dem Kauf bleibt: eine lebenslange Lizenz ohne Abo, Warnungen bei knappem Speicher, App-Details, Caches direkt aus der Warnung leeren und unbenutzte Apps entfernen.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>新機能</h3>
+<ul>
+<li><b>フル版のSwabbieでできることを、設定でそのまま確認できます。</b> 試用期間中は「設定」→「License」に残り日数が表示され、クリックひとつで購入後もずっと使えるものを確認できます：サブスクなしの永久ライセンス、空き容量不足の警告、アプリの詳細、警告からのキャッシュ消去、使っていないアプリの削除。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>नवीन काय</h3>
+<ul>
+<li><b>फुल Swabbie काय देते ते सेटिंग्जमध्येच पाहा.</b> ट्रायलदरम्यान सेटिंग्ज → License मध्ये किती दिवस बाकी आहेत ते दिसते, आणि एका क्लिकमध्ये — खरेदीनंतर तुमच्याकडे काय राहील: सबस्क्रिप्शनशिवाय आजीवन परवाना, कमी जागेचे इशारे, ॲपचे तपशील, इशाऱ्यातूनच कॅशे साफ करणे आणि न वापरलेली ॲप्स काढणे.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Có gì mới</h3>
+<ul>
+<li><b>Xem Swabbie bản đầy đủ có thêm gì, ngay trong Cài đặt.</b> Trong thời gian dùng thử, Cài đặt → License cho biết còn bao nhiêu ngày và, chỉ với một cú nhấp, những gì bạn giữ được sau khi mua: giấy phép trọn đời không cần đăng ký, cảnh báo sắp hết dung lượng, chi tiết ứng dụng, xóa bộ nhớ đệm ngay từ cảnh báo và xóa ứng dụng không dùng.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>కొత్తవి</h3>
+<ul>
+<li><b>ఫుల్ Swabbie ఏమి జోడిస్తుందో సెట్టింగ్‌లలోనే చూడండి.</b> ట్రయల్ సమయంలో సెట్టింగ్‌లు → License ఇంకా ఎన్ని రోజులు మిగిలాయో చూపిస్తుంది, ఒక్క క్లిక్‌తో కొన్న తర్వాత మీకు ఏమి ఉంటుందో కూడా: సబ్‌స్క్రిప్షన్ లేని జీవితకాల లైసెన్స్, తక్కువ స్థలం హెచ్చరికలు, యాప్ వివరాలు, హెచ్చరిక నుండే కాష్‌లను క్లియర్ చేయడం, వాడని యాప్‌లను తొలగించడం.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>Yenilikler</h3>
+<ul>
+<li><b>Tam Swabbie’nin neler kattığını doğrudan Ayarlar’da görün.</b> Deneme süresince Ayarlar → License kaç gün kaldığını ve tek tıkla satın aldıktan sonra sizde neyin kalacağını gösterir: aboneliksiz ömür boyu lisans, az alan uyarıları, uygulama ayrıntıları, uyarıdan önbellek temizleme ve kullanılmayan uygulamaları kaldırma.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>புதியவை</h3>
+<ul>
+<li><b>முழு Swabbie என்ன சேர்க்கிறது என்பதை அமைப்புகளிலேயே பாருங்கள்.</b> சோதனைக் காலத்தில் அமைப்புகள் → License இன்னும் எத்தனை நாட்கள் உள்ளன என்பதைக் காட்டும்; ஒரே கிளிக்கில், வாங்கிய பிறகு உங்களிடம் என்ன இருக்கும் என்பதையும்: சந்தா இல்லாத வாழ்நாள் உரிமம், இடம் குறைவு எச்சரிக்கைகள், ஆப் விவரங்கள், எச்சரிக்கையிலிருந்தே கேஷ்களை அழித்தல், பயன்படுத்தாத ஆப்களை நீக்குதல்.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>新功能</h3>
+<ul>
+<li><b>直接在「設定」中了解完整版 Swabbie 帶來什麼。</b> 試用期間，「設定」→「License」會顯示還剩幾天，按一下就能看到購買後永久保留的內容：不需訂閱的終身授權、空間不足警告、App 詳細資訊、從警告中清除快取，以及移除未使用的 App。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>새로운 기능</h3>
+<ul>
+<li><b>정식 Swabbie가 무엇을 더하는지 설정에서 바로 확인하세요.</b> 체험 기간 동안 설정 → License에서 남은 일수를 보여 주고, 클릭 한 번으로 구입 후 계속 갖게 되는 기능을 보여 줍니다: 구독 없는 평생 라이선스, 공간 부족 경고, 앱 세부 정보, 경고에서 캐시 지우기, 사용하지 않는 앱 제거.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Novità</h3>
+<ul>
+<li><b>Scopri cosa aggiunge Swabbie completo, direttamente nelle Impostazioni.</b> Durante la prova, Impostazioni → License mostra quanti giorni restano e, con un clic, cosa resta tuo dopo l’acquisto: una licenza a vita senza abbonamento, gli avvisi di spazio insufficiente, i dettagli delle app, la pulizia delle cache dall’avviso e la rimozione delle app inutilizzate.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>มีอะไรใหม่</h3>
+<ul>
+<li><b>ดูว่า Swabbie เวอร์ชันเต็มเพิ่มอะไรบ้าง ได้ในการตั้งค่าเลย</b> ระหว่างช่วงทดลองใช้ การตั้งค่า → License จะแสดงว่าเหลืออีกกี่วัน และในคลิกเดียวจะแสดงสิ่งที่คุณจะได้เก็บไว้หลังซื้อ: ไลเซนส์ตลอดชีพไม่ต้องสมัครสมาชิก คำเตือนเมื่อพื้นที่เหลือน้อย รายละเอียดแอป การล้างแคชจากคำเตือน และการลบแอปที่ไม่ได้ใช้</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Nowości</h3>
+<ul>
+<li><b>Zobacz, co daje pełne Swabbie, prosto w Ustawieniach.</b> W okresie próbnym Ustawienia → License pokazują, ile dni zostało, a jednym kliknięciem — co zostanie z Tobą po zakupie: dożywotnia licencja bez subskrypcji, ostrzeżenia o braku miejsca, szczegóły aplikacji, czyszczenie pamięci podręcznej z ostrzeżenia i usuwanie nieużywanych aplikacji.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Нове</h3>
+<ul>
+<li><b>Що дає повна версія Swabbie — просто в Налаштуваннях.</b> Під час пробного періоду Налаштування → License показують, скільки днів залишилося, а одним клацанням — що залишиться з вами після покупки: довічна ліцензія без підписки, попередження про брак місця, подробиці про програми, очищення кешів із попередження та видалення непотрібних програм.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Nieuw</h3>
+<ul>
+<li><b>Zie direct in Instellingen wat de volledige Swabbie toevoegt.</b> Tijdens de proefperiode toont Instellingen → License hoeveel dagen er nog over zijn en, met één klik, wat je na aankoop houdt: een levenslange licentie zonder abonnement, waarschuwingen bij weinig ruimte, appdetails, caches wissen vanuit de waarschuwing en ongebruikte apps verwijderen.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Se vad hela Swabbie ger, direkt i Inställningar.</b> Under provperioden visar Inställningar → License hur många dagar som är kvar och, med ett klick, vad du behåller efter köpet: en livstidslicens utan abonnemang, varningar om lite utrymme, appinfo, rensning av cacheminnen från varningen och borttagning av oanvända appar.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Novinky</h3>
+<ul>
+<li><b>Podívejte se, co přidává plné Swabbie, přímo v Nastavení.</b> Během zkušebního období ukazuje Nastavení → License, kolik dní zbývá, a jedním kliknutím i to, co vám po koupi zůstane: doživotní licence bez předplatného, upozornění na nedostatek místa, podrobnosti o aplikacích, čištění mezipamětí z upozornění a odstranění nepoužívaných aplikací.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Nyt</h3>
+<ul>
+<li><b>Se, hvad den fulde Swabbie giver, direkte i Indstillinger.</b> I prøveperioden viser Indstillinger → License, hvor mange dage der er tilbage, og med ét klik, hvad du beholder efter købet: en livstidslicens uden abonnement, advarsler om lav plads, appdetaljer, rydning af caches fra advarslen og fjernelse af ubrugte apps.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Uutta</h3>
+<ul>
+<li><b>Katso suoraan asetuksista, mitä täysi Swabbie tuo.</b> Kokeilun aikana Asetukset → License näyttää, montako päivää on jäljellä, ja yhdellä klikkauksella, mitä jää sinulle oston jälkeen: elinikäinen lisenssi ilman tilausta, varoitukset vähäisestä tilasta, apin tiedot, välimuistien tyhjennys varoituksesta ja käyttämättömien appien poisto.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Nytt</h3>
+<ul>
+<li><b>Se hva hele Swabbie gir, rett i Innstillinger.</b> I prøveperioden viser Innstillinger → License hvor mange dager som er igjen og, med ett klikk, hva du beholder etter kjøpet: en livstidslisens uten abonnement, varsler om lite plass, appdetaljer, tømming av buffere fra varselet og fjerning av ubrukte apper.</li>
+</ul>
+      ]]></description>
+      <swabbie:dmg url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.2/Swabbie-2.3.2.dmg" length="14845906"/>
+      <enclosure url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.2/Swabbie-2.3.2.zip" length="13925990" type="application/octet-stream"
+                 sparkle:edSignature="nwX/eIj0yeK2uufO5iU6r4Ioahe5tNjrXgl/M5Gumf8SqZLTti2Bqwj1xc5T6MHM3A8gUdtRak3q8GE5o6ZEDw=="/>
+    </item>
+    <item>
       <title>Swabbie 2.3.1</title>
       <pubDate>Mon, 07 Dec 2026 22:43:10 GMT</pubDate>
       <sparkle:version>10</sparkle:version>

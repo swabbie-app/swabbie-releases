@@ -7,6 +7,184 @@
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
+      <title>Swabbie 2.3.4</title>
+      <pubDate>Wed, 09 Dec 2026 15:05:17 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>2.3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>Improved</h3>
+<ul>
+<li><b>Choose what to clear in browser caches.</b> When you clear Chrome, Chromium, Edge, Brave or another Chromium-based browser, you can now choose which data to remove. The cache is always cleared; offline website data is listed separately with a short explanation, so you decide whether to delete it. Cookies, passwords, history and bookmarks are never touched.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>改进</h3>
+<ul>
+<li><b>自行选择清除浏览器缓存中的哪些内容。</b> 清理 Chrome、Chromium、Edge、Brave 或其他基于 Chromium 的浏览器时，现在可以选择要删除哪些数据。缓存始终会被清除；网站离线数据会单独列出并附简短说明，由你决定是否删除。Cookie、密码、历史记录和书签绝不会被触碰。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>सुधार</h3>
+<ul>
+<li><b>ब्राउज़र कैश में क्या साफ़ करना है, खुद चुनें।</b> Chrome, Chromium, Edge, Brave या किसी अन्य Chromium-आधारित ब्राउज़र को साफ़ करते समय अब आप चुन सकते हैं कि कौन-सा डेटा हटाना है। कैश हमेशा साफ़ होता है; वेबसाइटों का ऑफ़लाइन डेटा छोटी व्याख्या के साथ अलग दिखाया जाता है, ताकि फ़ैसला आप करें। कुकीज़, पासवर्ड, इतिहास और बुकमार्क को कभी नहीं छुआ जाता।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Mejorado</h3>
+<ul>
+<li><b>Elige qué borrar en las cachés de los navegadores.</b> Al limpiar Chrome, Chromium, Edge, Brave u otro navegador basado en Chromium, ahora puedes elegir qué datos eliminar. La caché siempre se borra; los datos sin conexión de los sitios web aparecen aparte con una breve explicación, para que decidas tú. Las cookies, contraseñas, historial y marcadores nunca se tocan.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Amélioré</h3>
+<ul>
+<li><b>Choisissez ce que vous effacez dans les caches des navigateurs.</b> Quand vous nettoyez Chrome, Chromium, Edge, Brave ou un autre navigateur basé sur Chromium, vous pouvez désormais choisir les données à supprimer. Le cache est toujours effacé ; les données hors ligne des sites sont présentées à part avec une courte explication, pour que vous décidiez. Les cookies, mots de passe, l’historique et les signets ne sont jamais touchés.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>উন্নত</h3>
+<ul>
+<li><b>ব্রাউজার ক্যাশে কী মুছবেন, তা বেছে নিন।</b> Chrome, Chromium, Edge, Brave বা অন্য কোনো Chromium-ভিত্তিক ব্রাউজার পরিষ্কার করার সময় এখন আপনি বেছে নিতে পারেন কোন ডেটা মুছবেন। ক্যাশ সবসময় মোছা হয়; ওয়েবসাইটের অফলাইন ডেটা ছোট ব্যাখ্যাসহ আলাদা দেখানো হয়, যাতে সিদ্ধান্ত আপনি নেন। কুকি, পাসওয়ার্ড, ইতিহাস ও বুকমার্ক কখনো ছোঁয়া হয় না।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Melhorado</h3>
+<ul>
+<li><b>Escolha o que limpar nos caches dos navegadores.</b> Ao limpar o Chrome, Chromium, Edge, Brave ou outro navegador baseado no Chromium, agora você pode escolher quais dados remover. O cache é sempre limpo; os dados offline de sites aparecem separados com uma breve explicação, para você decidir. Cookies, senhas, histórico e favoritos nunca são tocados.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Улучшено</h3>
+<ul>
+<li><b>Выбор того, что очищать в кэшах браузеров.</b> При очистке Chrome, Chromium, Edge, Brave и других браузеров на Chromium теперь можно выбрать, какие данные удалить. Кэш очищается всегда, а офлайн-данные сайтов показаны отдельно с коротким пояснением — удалять их или нет, решаете вы. Cookies, пароли, история и закладки не затрагиваются никогда.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Ditingkatkan</h3>
+<ul>
+<li><b>Pilih apa yang dibersihkan dari cache browser.</b> Saat membersihkan Chrome, Chromium, Edge, Brave, atau browser berbasis Chromium lainnya, kini Anda dapat memilih data mana yang dihapus. Cache selalu dibersihkan; data offline situs web ditampilkan terpisah dengan penjelasan singkat, jadi Anda yang memutuskan. Cookie, kata sandi, riwayat, dan markah tidak pernah disentuh.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Verbessert</h3>
+<ul>
+<li><b>Wähle, was in Browser-Caches gelöscht wird.</b> Beim Leeren von Chrome, Chromium, Edge, Brave oder einem anderen Chromium-Browser kannst du jetzt auswählen, welche Daten entfernt werden. Der Cache wird immer geleert; Offline-Daten von Websites werden separat mit einer kurzen Erklärung angezeigt, damit du selbst entscheidest. Cookies, Passwörter, Verlauf und Lesezeichen bleiben immer unangetastet.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>改善</h3>
+<ul>
+<li><b>ブラウザのキャッシュで消去する内容を選べるように。</b> Chrome、Chromium、Edge、Brave などの Chromium 系ブラウザを消去するとき、削除するデータを選べるようになりました。キャッシュは常に消去され、Webサイトのオフラインデータは短い説明付きで別に表示されるので、削除するかどうかはあなたが決められます。Cookie、パスワード、履歴、ブックマークには一切触れません。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>सुधारणा</h3>
+<ul>
+<li><b>ब्राउझर कॅशेमधून काय साफ करायचे ते निवडा.</b> Chrome, Chromium, Edge, Brave किंवा इतर Chromium-आधारित ब्राउझर साफ करताना आता कोणता डेटा हटवायचा ते तुम्ही निवडू शकता. कॅशे नेहमी साफ होते; वेबसाइटचा ऑफलाइन डेटा छोट्या स्पष्टीकरणासह वेगळा दाखवला जातो, म्हणजे निर्णय तुमचा. कुकीज, पासवर्ड, इतिहास आणि बुकमार्कना कधीही हात लावला जात नाही.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Cải tiến</h3>
+<ul>
+<li><b>Chọn nội dung cần xóa trong bộ nhớ đệm trình duyệt.</b> Khi dọn Chrome, Chromium, Edge, Brave hoặc trình duyệt khác dựa trên Chromium, giờ bạn có thể chọn dữ liệu nào cần xóa. Bộ nhớ đệm luôn được xóa; dữ liệu ngoại tuyến của trang web được liệt kê riêng kèm giải thích ngắn để bạn tự quyết định. Cookie, mật khẩu, lịch sử và dấu trang không bao giờ bị động đến.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>మెరుగుపరచబడింది</h3>
+<ul>
+<li><b>బ్రౌజర్ కాష్‌లో ఏమి క్లియర్ చేయాలో ఎంచుకోండి.</b> Chrome, Chromium, Edge, Brave లేదా ఇతర Chromium ఆధారిత బ్రౌజర్‌ను క్లియర్ చేసేటప్పుడు ఇప్పుడు ఏ డేటాను తొలగించాలో మీరు ఎంచుకోవచ్చు. కాష్ ఎల్లప్పుడూ క్లియర్ అవుతుంది; వెబ్‌సైట్ల ఆఫ్‌లైన్ డేటా చిన్న వివరణతో విడిగా చూపబడుతుంది, కాబట్టి నిర్ణయం మీదే. కుకీలు, పాస్‌వర్డ్‌లు, చరిత్ర, బుక్‌మార్క్‌లను ఎప్పుడూ తాకరు.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>İyileştirildi</h3>
+<ul>
+<li><b>Tarayıcı önbelleklerinde neyin temizleneceğini seçin.</b> Chrome, Chromium, Edge, Brave veya Chromium tabanlı başka bir tarayıcıyı temizlerken artık hangi verilerin silineceğini seçebilirsiniz. Önbellek her zaman temizlenir; web sitelerinin çevrimdışı verileri kısa bir açıklamayla ayrı listelenir, karar sizindir. Çerezlere, parolalara, geçmişe ve yer işaretlerine asla dokunulmaz.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>மேம்படுத்தப்பட்டது</h3>
+<ul>
+<li><b>உலாவி கேஷில் எதை அழிப்பது என்பதைத் தேர்வுசெய்யுங்கள்.</b> Chrome, Chromium, Edge, Brave அல்லது வேறு Chromium அடிப்படையிலான உலாவியைச் சுத்தம் செய்யும்போது, எந்தத் தரவை நீக்குவது என்பதை இப்போது நீங்கள் தேர்வுசெய்யலாம். கேஷ் எப்போதும் அழிக்கப்படும்; இணையதளங்களின் ஆஃப்லைன் தரவு சிறு விளக்கத்துடன் தனியாகக் காட்டப்படும், எனவே முடிவு உங்களுடையது. குக்கீகள், கடவுச்சொற்கள், வரலாறு, புக்மார்க்குகள் ஒருபோதும் தொடப்படாது.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>改進</h3>
+<ul>
+<li><b>自行選擇要清除瀏覽器快取中的哪些內容。</b> 清理 Chrome、Chromium、Edge、Brave 或其他以 Chromium 為基礎的瀏覽器時，現在可以選擇要刪除哪些資料。快取一律會清除；網站離線資料會另外列出並附簡短說明，由你決定是否刪除。Cookie、密碼、瀏覽記錄和書籤絕不會被更動。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>개선</h3>
+<ul>
+<li><b>브라우저 캐시에서 지울 항목을 선택하세요.</b> Chrome, Chromium, Edge, Brave 등 Chromium 기반 브라우저를 정리할 때 이제 삭제할 데이터를 선택할 수 있습니다. 캐시는 항상 지워지며, 웹사이트 오프라인 데이터는 짧은 설명과 함께 따로 표시되어 직접 결정할 수 있습니다. 쿠키, 암호, 방문 기록, 책갈피는 절대 건드리지 않습니다.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Migliorato</h3>
+<ul>
+<li><b>Scegli cosa cancellare nelle cache dei browser.</b> Quando pulisci Chrome, Chromium, Edge, Brave o un altro browser basato su Chromium, ora puoi scegliere quali dati rimuovere. La cache viene sempre svuotata; i dati offline dei siti sono elencati a parte con una breve spiegazione, così decidi tu. Cookie, password, cronologia e preferiti non vengono mai toccati.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>ปรับปรุง</h3>
+<ul>
+<li><b>เลือกได้ว่าจะล้างอะไรในแคชของเบราว์เซอร์</b> เมื่อล้าง Chrome, Chromium, Edge, Brave หรือเบราว์เซอร์อื่นที่ใช้ Chromium ตอนนี้คุณเลือกได้ว่าจะลบข้อมูลใด แคชจะถูกล้างเสมอ ส่วนข้อมูลออฟไลน์ของเว็บไซต์จะแสดงแยกพร้อมคำอธิบายสั้นๆ ให้คุณตัดสินใจเอง คุกกี้ รหัสผ่าน ประวัติ และบุ๊กมาร์กจะไม่ถูกแตะต้องเลย</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Ulepszono</h3>
+<ul>
+<li><b>Wybierz, co wyczyścić w pamięci podręcznej przeglądarek.</b> Podczas czyszczenia Chrome, Chromium, Edge, Brave lub innej przeglądarki opartej na Chromium możesz teraz wybrać, które dane usunąć. Pamięć podręczna jest zawsze czyszczona; dane offline witryn są pokazane osobno z krótkim wyjaśnieniem, więc decydujesz sam. Pliki cookie, hasła, historia i zakładki nigdy nie są ruszane.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Покращено</h3>
+<ul>
+<li><b>Вибір того, що очищати в кешах браузерів.</b> Під час очищення Chrome, Chromium, Edge, Brave та інших браузерів на Chromium тепер можна вибрати, які дані видалити. Кеш очищується завжди, а офлайн-дані сайтів показано окремо з коротким поясненням — видаляти їх чи ні, вирішуєте ви. Cookies, паролі, історія та закладки ніколи не зачіпаються.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Verbeterd</h3>
+<ul>
+<li><b>Kies wat je wist in browsercaches.</b> Bij het opschonen van Chrome, Chromium, Edge, Brave of een andere Chromium-browser kun je nu kiezen welke gegevens je verwijdert. De cache wordt altijd gewist; offline websitegegevens staan apart met een korte uitleg, zodat jij beslist. Cookies, wachtwoorden, geschiedenis en bladwijzers worden nooit aangeraakt.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Förbättrat</h3>
+<ul>
+<li><b>Välj vad som rensas i webbläsarens cache.</b> När du rensar Chrome, Chromium, Edge, Brave eller en annan Chromium-baserad webbläsare kan du nu välja vilka data som tas bort. Cachen rensas alltid; offlinedata för webbplatser visas separat med en kort förklaring, så att du bestämmer. Cookies, lösenord, historik och bokmärken rörs aldrig.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Vylepšeno</h3>
+<ul>
+<li><b>Vyberte, co se v mezipaměti prohlížečů smaže.</b> Při čištění Chrome, Chromia, Edge, Brave nebo jiného prohlížeče na Chromiu teď můžete vybrat, která data odstranit. Mezipaměť se maže vždy; offline data webů jsou uvedena zvlášť s krátkým vysvětlením, takže rozhodujete vy. Cookies, hesel, historie a záložek se nic nikdy nedotkne.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Forbedret</h3>
+<ul>
+<li><b>Vælg, hvad der ryddes i browserens cache.</b> Når du rydder Chrome, Chromium, Edge, Brave eller en anden Chromium-baseret browser, kan du nu vælge, hvilke data der fjernes. Cachen ryddes altid; offlinedata for websteder vises separat med en kort forklaring, så du selv bestemmer. Cookies, adgangskoder, historik og bogmærker røres aldrig.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Parannettu</h3>
+<ul>
+<li><b>Valitse, mitä selainten välimuisteista tyhjennetään.</b> Kun tyhjennät Chromen, Chromiumin, Edgen, Braven tai muun Chromium-pohjaisen selaimen, voit nyt valita, mitkä tiedot poistetaan. Välimuisti tyhjennetään aina; sivustojen offline-tiedot näytetään erikseen lyhyen selityksen kanssa, joten päätät itse. Evästeisiin, salasanoihin, historiaan ja kirjanmerkkeihin ei koskaan kosketa.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Forbedret</h3>
+<ul>
+<li><b>Velg hva som tømmes i nettleserbuffere.</b> Når du tømmer Chrome, Chromium, Edge, Brave eller en annen Chromium-basert nettleser, kan du nå velge hvilke data som fjernes. Bufferen tømmes alltid; frakoblede nettstedsdata vises separat med en kort forklaring, så du bestemmer selv. Informasjonskapsler, passord, logg og bokmerker røres aldri.</li>
+</ul>
+      ]]></description>
+      <swabbie:dmg url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.4/Swabbie-2.3.4.dmg" length="14933349"/>
+      <enclosure url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.3.4/Swabbie-2.3.4.zip" length="14002837" type="application/octet-stream"
+                 sparkle:edSignature="CqkpxaL3iklx9wDkHxhiiYi8we4dY+12zv+zndwc1fYpKx8xhK6jOmYZyoglBdZEEbMlqe95k4JR9lxmPD1DAA=="/>
+    </item>
+    <item>
       <title>Swabbie 2.3.3</title>
       <pubDate>Tue, 08 Dec 2026 15:05:17 GMT</pubDate>
       <sparkle:version>12</sparkle:version>

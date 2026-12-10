@@ -7,6 +7,240 @@
     <language>en</language>
     <!-- items: release.sh добавляет новые версии сразу под этой строкой, новые сверху -->
     <item>
+      <title>Swabbie 2.4.0</title>
+      <pubDate>Thu, 10 Dec 2026 10:54:06 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="en"><![CDATA[
+<h3>Improved</h3>
+<ul>
+<li><b>Choose what to clear in more apps.</b> Browsers and apps built like them (Slack, Discord, Cursor, Notion and others) now show what sits next to their cache: offline data you can choose to delete, and personal data — sign-ins, history, website storage — with its size, marked «Never deleted». Firefox and Thunderbird show your site data and mail the same way. The same choice appears for folders in ~/Library/Caches and App Store apps.</li>
+<li><b>Folders Swabbie doesn’t recognize yet.</b> If an unknown app keeps a folder named like a cache, it stays in the list with its size, but it’s cleared only if you tick it, and the one-click cleanup never takes it.</li>
+<li><b>Clearer confirmations.</b> Lightroom previews, Final Cut render files and Hugging Face models now say whether they’ll be downloaded again or rebuilt. Final Cut render files no longer count toward the space that’s safe to clear.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hans"><![CDATA[
+<h3>改进</h3>
+<ul>
+<li><b>在更多应用中选择要清除的内容。</b> 浏览器以及以类似方式构建的应用（Slack、Discord、Cursor、Notion 等）现在会显示缓存旁边还有什么：可按需删除的离线数据，以及个人数据——登录信息、历史记录、网站存储——并显示大小和“永不删除”标记。Firefox 和 Thunderbird 也以同样方式显示网站数据和邮件。~/Library/Caches 中的文件夹和 App Store 应用也提供同样的选择。</li>
+<li><b>Swabbie 还不认识的文件夹。</b> 如果某个未知应用保存了名称像缓存的文件夹，它会带着大小留在列表中，但只有你勾选时才会清除，一键清理永远不会动它。</li>
+<li><b>更清楚的确认提示。</b> Lightroom 预览、Final Cut 渲染文件和 Hugging Face 模型现在会说明它们会被重新下载还是重新生成。Final Cut 渲染文件不再计入可安全释放的空间。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="hi"><![CDATA[
+<h3>सुधार</h3>
+<ul>
+<li><b>ज़्यादा ऐप्स में चुनें कि क्या साफ़ करना है।</b> ब्राउज़र और उन्हीं की तरह बने ऐप्स (Slack, Discord, Cursor, Notion और अन्य) अब दिखाते हैं कि उनके कैश के पास क्या है: ऑफ़लाइन डेटा, जिसे आप चाहें तो हटा सकते हैं, और निजी डेटा — साइन-इन, इतिहास, वेबसाइट स्टोरेज — उसके आकार और “कभी नहीं हटाया जाता” चिह्न के साथ। Firefox और Thunderbird भी आपकी वेबसाइटों का डेटा और मेल इसी तरह दिखाते हैं। यही विकल्प ~/Library/Caches के फ़ोल्डरों और App Store ऐप्स के लिए भी दिखता है।</li>
+<li><b>ऐसे फ़ोल्डर जिन्हें Swabbie अभी नहीं पहचानता।</b> अगर कोई अनजान ऐप कैश जैसे नाम वाला फ़ोल्डर रखता है, तो वह अपने आकार के साथ सूची में रहता है, लेकिन तभी साफ़ होता है जब आप उसे चुनें, और एक क्लिक वाली सफ़ाई उसे कभी नहीं लेती।</li>
+<li><b>ज़्यादा साफ़ पुष्टियाँ।</b> Lightroom प्रीव्यू, Final Cut रेंडर फ़ाइलें और Hugging Face मॉडल अब बताते हैं कि वे फिर से डाउनलोड होंगे या फिर से बनाए जाएँगे। Final Cut रेंडर फ़ाइलें अब उस जगह में नहीं गिनी जातीं जिसे सुरक्षित रूप से खाली किया जा सकता है।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="es"><![CDATA[
+<h3>Mejorado</h3>
+<ul>
+<li><b>Elige qué limpiar en más apps.</b> Los navegadores y las apps hechas como ellos (Slack, Discord, Cursor, Notion y otras) ahora muestran lo que hay junto a su caché: datos sin conexión que puedes eliminar si quieres, y datos personales —inicios de sesión, historial, almacenamiento de sitios— con su tamaño y la marca «Nunca se elimina». Firefox y Thunderbird muestran igual los datos de sitios y el correo. La misma elección aparece para las carpetas de ~/Library/Caches y las apps de la App Store.</li>
+<li><b>Carpetas que Swabbie aún no conoce.</b> Si una app desconocida guarda una carpeta con nombre de caché, se queda en la lista con su tamaño, pero solo se limpia si la marcas, y la limpieza con un clic nunca la toca.</li>
+<li><b>Confirmaciones más claras.</b> Las previsualizaciones de Lightroom, los archivos de render de Final Cut y los modelos de Hugging Face ahora indican si se volverán a descargar o se regenerarán. Los archivos de render de Final Cut ya no cuentan en el espacio que se puede liberar con seguridad.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fr"><![CDATA[
+<h3>Amélioré</h3>
+<ul>
+<li><b>Choisissez quoi vider dans davantage d’apps.</b> Les navigateurs et les apps construites comme eux (Slack, Discord, Cursor, Notion et d’autres) montrent désormais ce qui se trouve à côté de leur cache : des données hors ligne que vous pouvez supprimer si vous le souhaitez, et vos données personnelles — connexions, historique, stockage des sites — avec leur taille et la mention « Jamais supprimé ». Firefox et Thunderbird montrent de la même façon les données des sites et le courrier. Le même choix apparaît pour les dossiers de ~/Library/Caches et les apps de l’App Store.</li>
+<li><b>Dossiers que Swabbie ne connaît pas encore.</b> Si une app inconnue garde un dossier nommé comme un cache, il reste dans la liste avec sa taille, mais n’est vidé que si vous le cochez, et le nettoyage en un clic ne le prend jamais.</li>
+<li><b>Des confirmations plus claires.</b> Les aperçus Lightroom, les fichiers de rendu Final Cut et les modèles Hugging Face indiquent désormais s’ils seront retéléchargés ou recréés. Les fichiers de rendu Final Cut ne comptent plus dans l’espace libérable sans risque.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="bn"><![CDATA[
+<h3>উন্নত</h3>
+<ul>
+<li><b>আরও অ্যাপে কী মুছবেন তা বেছে নিন।</b> ব্রাউজার এবং একইভাবে তৈরি অ্যাপ (Slack, Discord, Cursor, Notion এবং অন্যান্য) এখন দেখায় তাদের ক্যাশের পাশে কী আছে: অফলাইন ডেটা, যা চাইলে মুছতে পারেন, এবং ব্যক্তিগত ডেটা — সাইন-ইন, ইতিহাস, ওয়েবসাইট স্টোরেজ — আকার ও “কখনো মোছা হয় না” চিহ্নসহ। Firefox ও Thunderbird-ও একইভাবে ওয়েবসাইটের ডেটা ও মেইল দেখায়। ~/Library/Caches-এর ফোল্ডার ও App Store অ্যাপের জন্যও একই পছন্দ দেখা যায়।</li>
+<li><b>যে ফোল্ডারগুলো Swabbie এখনো চেনে না।</b> কোনো অচেনা অ্যাপ ক্যাশের মতো নামের ফোল্ডার রাখলে সেটি আকারসহ তালিকায় থাকে, কিন্তু আপনি টিক দিলেই কেবল মোছা হয়, আর এক ক্লিকের পরিষ্কার কখনো সেটি নেয় না।</li>
+<li><b>আরও স্পষ্ট নিশ্চিতকরণ।</b> Lightroom প্রিভিউ, Final Cut রেন্ডার ফাইল ও Hugging Face মডেল এখন জানায় সেগুলো আবার ডাউনলোড হবে নাকি আবার তৈরি হবে। Final Cut রেন্ডার ফাইল আর নিরাপদে খালি করা যায় এমন জায়গার মধ্যে গোনা হয় না।</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pt-BR"><![CDATA[
+<h3>Melhorado</h3>
+<ul>
+<li><b>Escolha o que limpar em mais apps.</b> Navegadores e apps feitos como eles (Slack, Discord, Cursor, Notion e outros) agora mostram o que fica ao lado do cache: dados offline que você pode apagar se quiser, e dados pessoais — logins, histórico, armazenamento de sites — com o tamanho e a marca “Nunca apagado”. Firefox e Thunderbird mostram do mesmo jeito os dados de sites e o e-mail. A mesma escolha aparece para pastas em ~/Library/Caches e apps da App Store.</li>
+<li><b>Pastas que o Swabbie ainda não conhece.</b> Se um app desconhecido guarda uma pasta com nome de cache, ela continua na lista com o tamanho, mas só é limpa se você marcá-la, e a limpeza com um clique nunca a leva.</li>
+<li><b>Confirmações mais claras.</b> Prévias do Lightroom, arquivos de renderização do Final Cut e modelos do Hugging Face agora dizem se serão baixados de novo ou recriados. Arquivos de renderização do Final Cut não contam mais no espaço que pode ser liberado com segurança.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<h3>Улучшено</h3>
+<ul>
+<li><b>Выбор того, что очищать, — в большем числе программ.</b> Браузеры и похожие на них программы (Slack, Discord, Cursor, Notion и другие) теперь показывают, что лежит рядом с кэшем: офлайн-данные, которые можно удалить по желанию, и личные данные — входы, историю, хранилища сайтов — с размером и пометкой «Не удаляется никогда». Firefox и Thunderbird так же показывают данные сайтов и почту. Такой же выбор появляется для папок в ~/Library/Caches и программ из App Store.</li>
+<li><b>Папки, которые Swabbie пока не знает.</b> Если незнакомая программа хранит папку с именем как у кэша, она остаётся в списке со своим размером, но очищается, только если вы её отметите, а очистка в одно нажатие её не берёт никогда.</li>
+<li><b>Понятнее подтверждения.</b> Превью Lightroom, файлы просчёта Final Cut и модели Hugging Face теперь говорят, скачаются ли они снова или будут созданы заново. Файлы просчёта Final Cut больше не входят в место, которое можно безопасно освободить.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="id"><![CDATA[
+<h3>Ditingkatkan</h3>
+<ul>
+<li><b>Pilih apa yang dibersihkan di lebih banyak aplikasi.</b> Browser dan aplikasi yang dibuat serupa (Slack, Discord, Cursor, Notion, dan lainnya) kini menampilkan apa yang ada di samping cache-nya: data offline yang bisa Anda hapus jika mau, dan data pribadi — info masuk, riwayat, penyimpanan situs — beserta ukurannya dan tanda “Tidak pernah dihapus”. Firefox dan Thunderbird menampilkan data situs dan email Anda dengan cara yang sama. Pilihan yang sama muncul untuk folder di ~/Library/Caches dan aplikasi App Store.</li>
+<li><b>Folder yang belum dikenal Swabbie.</b> Jika aplikasi yang tidak dikenal menyimpan folder bernama seperti cache, folder itu tetap ada di daftar beserta ukurannya, tetapi hanya dibersihkan jika Anda mencentangnya, dan pembersihan sekali klik tidak pernah mengambilnya.</li>
+<li><b>Konfirmasi yang lebih jelas.</b> Pratinjau Lightroom, file render Final Cut, dan model Hugging Face kini memberi tahu apakah akan diunduh lagi atau dibuat ulang. File render Final Cut tidak lagi dihitung dalam ruang yang aman untuk dikosongkan.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="de"><![CDATA[
+<h3>Verbessert</h3>
+<ul>
+<li><b>Wähle in mehr Apps, was gelöscht wird.</b> Browser und ähnlich aufgebaute Apps (Slack, Discord, Cursor, Notion und andere) zeigen jetzt, was neben ihrem Cache liegt: Offline-Daten, die du löschen kannst, wenn du willst, und persönliche Daten – Anmeldungen, Verlauf, Website-Speicher – mit ihrer Größe und dem Hinweis „Wird nie gelöscht“. Firefox und Thunderbird zeigen deine Website-Daten und Mails genauso. Dieselbe Auswahl gibt es für Ordner in ~/Library/Caches und Apps aus dem App Store.</li>
+<li><b>Ordner, die Swabbie noch nicht kennt.</b> Legt eine unbekannte App einen Ordner an, der wie ein Cache heißt, bleibt er mit seiner Größe in der Liste, wird aber nur geleert, wenn du ihn ankreuzt – die Bereinigung mit einem Klick lässt ihn immer aus.</li>
+<li><b>Klarere Bestätigungen.</b> Lightroom-Vorschauen, Final-Cut-Renderdateien und Hugging-Face-Modelle sagen jetzt, ob sie erneut geladen oder neu erstellt werden. Final-Cut-Renderdateien zählen nicht mehr zum Platz, der sicher freigegeben werden kann.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ja"><![CDATA[
+<h3>改善</h3>
+<ul>
+<li><b>より多くのアプリで消去する項目を選べるように。</b> ブラウザや同じ仕組みで作られたアプリ（Slack、Discord、Cursor、Notion など）で、キャッシュの横にあるものが表示されるようになりました。必要に応じて削除できるオフラインデータと、個人データ（サインイン情報、履歴、サイトのストレージ）がサイズと「削除されません」の表示付きで示されます。Firefox と Thunderbird も同じようにサイトのデータとメールを表示します。~/Library/Caches のフォルダや App Store のアプリでも同じように選べます。</li>
+<li><b>Swabbie がまだ認識していないフォルダ。</b> 未知のアプリがキャッシュのような名前のフォルダを持っている場合、そのフォルダはサイズとともにリストに残りますが、チェックを入れたときだけ消去され、ワンクリックのクリーンアップで消去されることはありません。</li>
+<li><b>わかりやすくなった確認。</b> Lightroom のプレビュー、Final Cut のレンダリングファイル、Hugging Face のモデルについて、再ダウンロードされるのか再生成されるのかが表示されるようになりました。Final Cut のレンダリングファイルは、安全に解放できる容量に含まれなくなりました。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="mr"><![CDATA[
+<h3>सुधारणा</h3>
+<ul>
+<li><b>अधिक ॲप्समध्ये काय साफ करायचे ते निवडा.</b> ब्राउझर आणि त्यांच्यासारखे बनवलेले ॲप्स (Slack, Discord, Cursor, Notion आणि इतर) आता त्यांच्या कॅशेशेजारी काय आहे ते दाखवतात: हवे असल्यास हटवता येणारा ऑफलाइन डेटा, आणि वैयक्तिक डेटा — साइन-इन, इतिहास, वेबसाइट स्टोरेज — त्याच्या आकारासह आणि “कधीही हटवले जात नाही” खुणेसह. Firefox आणि Thunderbird देखील तुमचा वेबसाइट डेटा आणि मेल अशाच प्रकारे दाखवतात. हीच निवड ~/Library/Caches मधील फोल्डर आणि App Store ॲप्ससाठीही दिसते.</li>
+<li><b>Swabbie ला अजून माहीत नसलेले फोल्डर.</b> एखादे अनोळखी ॲप कॅशेसारख्या नावाचे फोल्डर ठेवत असल्यास, ते त्याच्या आकारासह यादीत राहते, पण तुम्ही खूण केली तरच साफ होते, आणि एका क्लिकमधील साफसफाई ते कधीच घेत नाही.</li>
+<li><b>अधिक स्पष्ट पुष्टीकरणे.</b> Lightroom प्रिव्ह्यू, Final Cut रेंडर फाइल्स आणि Hugging Face मॉडेल्स आता सांगतात की ते पुन्हा डाउनलोड होतील की पुन्हा तयार होतील. Final Cut रेंडर फाइल्स आता सुरक्षितपणे मोकळ्या करता येणाऱ्या जागेत मोजल्या जात नाहीत.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="vi"><![CDATA[
+<h3>Cải tiến</h3>
+<ul>
+<li><b>Chọn mục cần dọn trong nhiều ứng dụng hơn.</b> Trình duyệt và các ứng dụng được xây dựng tương tự (Slack, Discord, Cursor, Notion và nhiều ứng dụng khác) giờ cho thấy những gì nằm cạnh bộ nhớ đệm: dữ liệu ngoại tuyến bạn có thể xóa nếu muốn, và dữ liệu cá nhân — đăng nhập, lịch sử, bộ nhớ trang web — kèm dung lượng và nhãn “Không bao giờ bị xóa”. Firefox và Thunderbird cũng hiển thị dữ liệu trang web và thư theo cách đó. Lựa chọn tương tự xuất hiện cho các thư mục trong ~/Library/Caches và ứng dụng từ App Store.</li>
+<li><b>Thư mục Swabbie chưa biết.</b> Nếu một ứng dụng chưa biết giữ thư mục có tên giống bộ nhớ đệm, thư mục đó vẫn nằm trong danh sách cùng dung lượng, nhưng chỉ được dọn khi bạn đánh dấu, và tính năng dọn bằng một lần nhấn không bao giờ lấy nó.</li>
+<li><b>Xác nhận rõ ràng hơn.</b> Bản xem trước Lightroom, tệp kết xuất Final Cut và mô hình Hugging Face giờ cho biết chúng sẽ được tải lại hay tạo lại. Tệp kết xuất Final Cut không còn được tính vào dung lượng có thể giải phóng an toàn.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="te"><![CDATA[
+<h3>మెరుగుపరచబడింది</h3>
+<ul>
+<li><b>మరిన్ని యాప్‌లలో ఏమి క్లియర్ చేయాలో ఎంచుకోండి.</b> బ్రౌజర్లు, వాటిలాగే తయారైన యాప్‌లు (Slack, Discord, Cursor, Notion మొదలైనవి) ఇప్పుడు తమ కాష్ పక్కన ఏముందో చూపిస్తాయి: మీరు కావాలంటే తొలగించగల ఆఫ్‌లైన్ డేటా, వ్యక్తిగత డేటా — సైన్-ఇన్‌లు, చరిత్ర, వెబ్‌సైట్ నిల్వ — దాని పరిమాణంతో, “ఎప్పటికీ తొలగించబడదు” గుర్తుతో. Firefox, Thunderbird కూడా వెబ్‌సైట్ డేటా, మెయిల్‌ను ఇలాగే చూపిస్తాయి. ~/Library/Caches లోని ఫోల్డర్‌లకు, App Store యాప్‌లకు కూడా ఇదే ఎంపిక కనిపిస్తుంది.</li>
+<li><b>Swabbieకి ఇంకా తెలియని ఫోల్డర్‌లు.</b> తెలియని యాప్ కాష్ లాంటి పేరుతో ఫోల్డర్ ఉంచితే, అది తన పరిమాణంతో జాబితాలో ఉంటుంది, కానీ మీరు టిక్ చేసినప్పుడే క్లియర్ అవుతుంది, ఒక్క క్లిక్ శుభ్రపరచడం దాన్ని ఎప్పుడూ తీసుకోదు.</li>
+<li><b>మరింత స్పష్టమైన నిర్ధారణలు.</b> Lightroom ప్రివ్యూలు, Final Cut రెండర్ ఫైల్‌లు, Hugging Face మోడల్‌లు ఇప్పుడు అవి మళ్లీ డౌన్‌లోడ్ అవుతాయో మళ్లీ తయారవుతాయో చెబుతాయి. Final Cut రెండర్ ఫైల్‌లు ఇకపై సురక్షితంగా ఖాళీ చేయగల స్థలంలో లెక్కించబడవు.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="tr"><![CDATA[
+<h3>İyileştirildi</h3>
+<ul>
+<li><b>Daha fazla uygulamada neyin temizleneceğini seçin.</b> Tarayıcılar ve onlar gibi yapılmış uygulamalar (Slack, Discord, Cursor, Notion ve diğerleri) artık önbelleklerinin yanında ne olduğunu gösteriyor: isterseniz silebileceğiniz çevrimdışı veriler ve kişisel veriler — oturumlar, geçmiş, site depolaması — boyutlarıyla ve “Asla silinmez” işaretiyle. Firefox ve Thunderbird site verilerinizi ve postalarınızı aynı şekilde gösteriyor. Aynı seçim ~/Library/Caches içindeki klasörler ve App Store uygulamaları için de çıkıyor.</li>
+<li><b>Swabbie’nin henüz tanımadığı klasörler.</b> Tanınmayan bir uygulama önbellek gibi adlandırılmış bir klasör tutuyorsa, klasör boyutuyla listede kalır ama yalnızca siz işaretlerseniz temizlenir; tek tıkla temizlik onu asla almaz.</li>
+<li><b>Daha anlaşılır onaylar.</b> Lightroom önizlemeleri, Final Cut işleme dosyaları ve Hugging Face modelleri artık yeniden mi indirileceklerini yoksa yeniden mi oluşturulacaklarını söylüyor. Final Cut işleme dosyaları artık güvenle boşaltılabilecek alana dahil edilmiyor.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ta"><![CDATA[
+<h3>மேம்படுத்தப்பட்டது</h3>
+<ul>
+<li><b>மேலும் பல ஆப்களில் எதை அழிப்பது எனத் தேர்ந்தெடுக்கலாம்.</b> உலாவிகளும் அவற்றைப் போலவே உருவாக்கப்பட்ட ஆப்களும் (Slack, Discord, Cursor, Notion மற்றும் பிற) இப்போது தங்கள் கேஷுக்கு அருகில் என்ன உள்ளது என்பதைக் காட்டுகின்றன: விரும்பினால் நீக்கக்கூடிய ஆஃப்லைன் தரவு, மற்றும் தனிப்பட்ட தரவு — உள்நுழைவுகள், வரலாறு, இணையதள சேமிப்பகம் — அதன் அளவுடனும் “ஒருபோதும் நீக்கப்படாது” குறியுடனும். Firefox, Thunderbird ஆகியவையும் இணையதளத் தரவையும் அஞ்சலையும் இதே போலக் காட்டுகின்றன. ~/Library/Caches இல் உள்ள கோப்புறைகளுக்கும் App Store ஆப்களுக்கும் இதே தேர்வு தோன்றும்.</li>
+<li><b>Swabbie-க்கு இன்னும் தெரியாத கோப்புறைகள்.</b> தெரியாத ஆப் ஒன்று கேஷ் போன்ற பெயருள்ள கோப்புறையை வைத்திருந்தால், அது தன் அளவுடன் பட்டியலில் இருக்கும், ஆனால் நீங்கள் டிக் செய்தால் மட்டுமே அழிக்கப்படும்; ஒரே கிளிக் சுத்தம் அதை ஒருபோதும் எடுக்காது.</li>
+<li><b>தெளிவான உறுதிப்படுத்தல்கள்.</b> Lightroom முன்னோட்டங்கள், Final Cut ரெண்டர் கோப்புகள், Hugging Face மாடல்கள் இப்போது அவை மீண்டும் பதிவிறக்கப்படுமா அல்லது மீண்டும் உருவாக்கப்படுமா என்று சொல்கின்றன. Final Cut ரெண்டர் கோப்புகள் இனி பாதுகாப்பாக விடுவிக்கக்கூடிய இடத்தில் கணக்கிடப்படாது.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="zh-Hant"><![CDATA[
+<h3>改進</h3>
+<ul>
+<li><b>在更多 App 中選擇要清除的內容。</b> 瀏覽器以及以類似方式打造的 App（Slack、Discord、Cursor、Notion 等）現在會顯示快取旁邊還有什麼：可依需要刪除的離線資料，以及個人資料——登入資訊、瀏覽記錄、網站儲存空間——並顯示大小和「永不刪除」標記。Firefox 和 Thunderbird 也以相同方式顯示網站資料和郵件。~/Library/Caches 中的檔案夾和 App Store 的 App 也提供相同的選擇。</li>
+<li><b>Swabbie 還不認識的檔案夾。</b> 如果某個未知的 App 保留了名稱像快取的檔案夾，它會連同大小留在列表中，但只有你勾選時才會清除，一鍵清理永遠不會動它。</li>
+<li><b>更清楚的確認提示。</b> Lightroom 預覽、Final Cut 算圖檔案和 Hugging Face 模型現在會說明它們會重新下載還是重新產生。Final Cut 算圖檔案不再計入可安全釋放的空間。</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ko"><![CDATA[
+<h3>개선</h3>
+<ul>
+<li><b>더 많은 앱에서 지울 항목 선택.</b> 브라우저와 같은 방식으로 만든 앱(Slack, Discord, Cursor, Notion 등)에서 이제 캐시 옆에 무엇이 있는지 보여 줍니다. 원하면 삭제할 수 있는 오프라인 데이터와, 로그인 정보, 방문 기록, 사이트 저장소 같은 개인 데이터를 크기와 ‘삭제되지 않음’ 표시와 함께 보여 줍니다. Firefox와 Thunderbird도 사이트 데이터와 메일을 같은 방식으로 보여 줍니다. ~/Library/Caches의 폴더와 App Store 앱에서도 같은 선택이 나타납니다.</li>
+<li><b>Swabbie가 아직 모르는 폴더.</b> 알 수 없는 앱이 캐시 같은 이름의 폴더를 가지고 있으면 크기와 함께 목록에 남지만, 체크한 경우에만 지워지며 원클릭 정리는 절대 가져가지 않습니다.</li>
+<li><b>더 명확해진 확인.</b> Lightroom 미리보기, Final Cut 렌더 파일, Hugging Face 모델은 이제 다시 다운로드되는지 다시 생성되는지 알려 줍니다. Final Cut 렌더 파일은 더 이상 안전하게 확보할 수 있는 공간에 포함되지 않습니다.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="it"><![CDATA[
+<h3>Migliorato</h3>
+<ul>
+<li><b>Scegli cosa svuotare in più app.</b> I browser e le app costruite come loro (Slack, Discord, Cursor, Notion e altre) ora mostrano cosa c’è accanto alla cache: dati offline che puoi eliminare se vuoi, e dati personali — accessi, cronologia, archivi dei siti — con la loro dimensione e la dicitura “Mai eliminato”. Firefox e Thunderbird mostrano allo stesso modo i dati dei siti e la posta. La stessa scelta compare per le cartelle in ~/Library/Caches e le app dell’App Store.</li>
+<li><b>Cartelle che Swabbie non conosce ancora.</b> Se un’app sconosciuta tiene una cartella con il nome di una cache, resta nell’elenco con la sua dimensione, ma viene svuotata solo se la selezioni, e la pulizia con un clic non la prende mai.</li>
+<li><b>Conferme più chiare.</b> Le anteprime di Lightroom, i file di rendering di Final Cut e i modelli di Hugging Face ora dicono se verranno riscaricati o ricreati. I file di rendering di Final Cut non contano più nello spazio liberabile in sicurezza.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="th"><![CDATA[
+<h3>ปรับปรุง</h3>
+<ul>
+<li><b>เลือกสิ่งที่จะล้างได้ในแอปมากขึ้น</b> เบราว์เซอร์และแอปที่สร้างแบบเดียวกัน (Slack, Discord, Cursor, Notion และอื่นๆ) จะแสดงสิ่งที่อยู่ข้างแคช ได้แก่ ข้อมูลออฟไลน์ที่คุณเลือกลบได้ และข้อมูลส่วนตัว — การลงชื่อเข้า ประวัติ พื้นที่จัดเก็บของเว็บไซต์ — พร้อมขนาดและป้าย “ไม่ถูกลบเด็ดขาด” Firefox และ Thunderbird ก็แสดงข้อมูลเว็บไซต์และอีเมลในแบบเดียวกัน ตัวเลือกเดียวกันนี้ยังมีสำหรับโฟลเดอร์ใน ~/Library/Caches และแอปจาก App Store</li>
+<li><b>โฟลเดอร์ที่ Swabbie ยังไม่รู้จัก</b> หากแอปที่ไม่รู้จักมีโฟลเดอร์ที่ตั้งชื่อเหมือนแคช โฟลเดอร์นั้นจะยังอยู่ในรายการพร้อมขนาด แต่จะถูกล้างเฉพาะเมื่อคุณเลือก และการล้างด้วยคลิกเดียวจะไม่แตะต้องมันเลย</li>
+<li><b>การยืนยันที่ชัดเจนขึ้น</b> ภาพตัวอย่างของ Lightroom ไฟล์เรนเดอร์ของ Final Cut และโมเดลของ Hugging Face จะบอกว่าจะถูกดาวน์โหลดใหม่หรือสร้างใหม่ ไฟล์เรนเดอร์ของ Final Cut จะไม่ถูกนับรวมในพื้นที่ที่ล้างได้อย่างปลอดภัยอีกต่อไป</li>
+</ul>
+      ]]></description>
+      <description xml:lang="pl"><![CDATA[
+<h3>Ulepszono</h3>
+<ul>
+<li><b>Wybierz, co wyczyścić, w większej liczbie aplikacji.</b> Przeglądarki i aplikacje zbudowane podobnie (Slack, Discord, Cursor, Notion i inne) pokazują teraz, co leży obok ich pamięci podręcznej: dane offline, które możesz usunąć, jeśli chcesz, oraz dane osobiste – logowania, historię, pamięć witryn – z rozmiarem i oznaczeniem „Nigdy nie usuwane”. Firefox i Thunderbird pokazują tak samo dane witryn i pocztę. Ten sam wybór pojawia się dla folderów w ~/Library/Caches i aplikacji z App Store.</li>
+<li><b>Foldery, których Swabbie jeszcze nie zna.</b> Jeśli nieznana aplikacja trzyma folder nazwany jak pamięć podręczna, zostaje on na liście ze swoim rozmiarem, ale jest czyszczony tylko wtedy, gdy go zaznaczysz, a czyszczenie jednym kliknięciem nigdy go nie bierze.</li>
+<li><b>Czytelniejsze potwierdzenia.</b> Podglądy Lightroom, pliki renderowania Final Cut i modele Hugging Face mówią teraz, czy zostaną pobrane ponownie, czy odtworzone. Pliki renderowania Final Cut nie wliczają się już do miejsca, które można bezpiecznie zwolnić.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="uk"><![CDATA[
+<h3>Покращено</h3>
+<ul>
+<li><b>Вибір того, що очищати, — у більшій кількості програм.</b> Браузери та схожі на них програми (Slack, Discord, Cursor, Notion та інші) тепер показують, що лежить поруч із кешем: офлайн-дані, які можна видалити за бажанням, і особисті дані — входи, історію, сховища сайтів — з розміром і позначкою «Ніколи не видаляється». Firefox і Thunderbird так само показують дані сайтів і пошту. Такий самий вибір з’являється для папок у ~/Library/Caches і програм з App Store.</li>
+<li><b>Папки, яких Swabbie поки не знає.</b> Якщо незнайома програма зберігає папку з назвою як у кешу, вона лишається у списку зі своїм розміром, але очищується, лише якщо ви її позначите, а очищення одним натисканням її ніколи не бере.</li>
+<li><b>Зрозуміліші підтвердження.</b> Прев’ю Lightroom, файли рендерингу Final Cut і моделі Hugging Face тепер повідомляють, чи завантажаться вони знову, чи будуть створені заново. Файли рендерингу Final Cut більше не входять у місце, яке можна безпечно звільнити.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nl"><![CDATA[
+<h3>Verbeterd</h3>
+<ul>
+<li><b>Kies in meer apps wat je wist.</b> Browsers en apps die net zo zijn gebouwd (Slack, Discord, Cursor, Notion en andere) tonen nu wat er naast hun cache staat: offline gegevens die je kunt verwijderen als je wilt, en persoonlijke gegevens – inlogs, geschiedenis, websiteopslag – met hun grootte en het label ‘Nooit verwijderd’. Firefox en Thunderbird tonen je websitegegevens en mail op dezelfde manier. Dezelfde keuze verschijnt voor mappen in ~/Library/Caches en apps uit de App Store.</li>
+<li><b>Mappen die Swabbie nog niet kent.</b> Als een onbekende app een map heeft die als een cache heet, blijft die met zijn grootte in de lijst, maar wordt alleen gewist als je hem aanvinkt, en de opschoning met één klik neemt hem nooit mee.</li>
+<li><b>Duidelijkere bevestigingen.</b> Lightroom-voorvertoningen, Final Cut-renderbestanden en Hugging Face-modellen vertellen nu of ze opnieuw worden gedownload of opnieuw opgebouwd. Final Cut-renderbestanden tellen niet meer mee in de ruimte die veilig kan worden vrijgemaakt.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="sv"><![CDATA[
+<h3>Förbättrat</h3>
+<ul>
+<li><b>Välj vad som ska rensas i fler appar.</b> Webbläsare och appar som är byggda likadant (Slack, Discord, Cursor, Notion med flera) visar nu vad som ligger bredvid deras cache: offlinedata som du kan radera om du vill, och personliga data – inloggningar, historik, webbplatslagring – med storlek och märkningen ”Raderas aldrig”. Firefox och Thunderbird visar webbplatsdata och e-post på samma sätt. Samma val visas för mappar i ~/Library/Caches och appar från App Store.</li>
+<li><b>Mappar som Swabbie inte känner till ännu.</b> Om en okänd app har en mapp som heter som en cache finns den kvar i listan med sin storlek, men rensas bara om du markerar den, och rensningen med ett klick tar den aldrig.</li>
+<li><b>Tydligare bekräftelser.</b> Förhandsvisningar i Lightroom, renderingsfiler i Final Cut och modeller från Hugging Face talar nu om ifall de hämtas igen eller byggs upp igen. Renderingsfiler i Final Cut räknas inte längre till utrymmet som säkert kan frigöras.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="cs"><![CDATA[
+<h3>Vylepšeno</h3>
+<ul>
+<li><b>Vyberte, co vyčistit, ve více aplikacích.</b> Prohlížeče a aplikace postavené podobně (Slack, Discord, Cursor, Notion a další) teď ukazují, co leží vedle jejich mezipaměti: offline data, která můžete smazat, pokud chcete, a osobní data – přihlášení, historii, úložiště webů – s velikostí a označením „Nikdy se nemaže“. Firefox a Thunderbird stejně ukazují data webů a poštu. Stejná volba se objeví u složek v ~/Library/Caches a aplikací z App Storu.</li>
+<li><b>Složky, které Swabbie zatím nezná.</b> Pokud neznámá aplikace má složku pojmenovanou jako mezipaměť, zůstane v seznamu se svou velikostí, ale vyčistí se, jen když ji zaškrtnete, a čištění jedním kliknutím ji nikdy nevezme.</li>
+<li><b>Srozumitelnější potvrzení.</b> Náhledy Lightroomu, renderované soubory Final Cutu a modely Hugging Face teď říkají, zda se znovu stáhnou, nebo znovu vytvoří. Renderované soubory Final Cutu se už nezapočítávají do místa, které lze bezpečně uvolnit.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="da"><![CDATA[
+<h3>Forbedret</h3>
+<ul>
+<li><b>Vælg, hvad der skal ryddes, i flere apps.</b> Browsere og apps, der er bygget på samme måde (Slack, Discord, Cursor, Notion og andre), viser nu, hvad der ligger ved siden af deres cache: offlinedata, som du kan slette, hvis du vil, og personlige data – logins, historik, webstedslagring – med størrelse og mærket ”Slettes aldrig”. Firefox og Thunderbird viser dine webstedsdata og din mail på samme måde. Det samme valg vises for mapper i ~/Library/Caches og apps fra App Store.</li>
+<li><b>Mapper, som Swabbie ikke kender endnu.</b> Hvis en ukendt app har en mappe, der hedder som en cache, bliver den på listen med sin størrelse, men den ryddes kun, hvis du markerer den, og oprydningen med ét klik tager den aldrig.</li>
+<li><b>Tydeligere bekræftelser.</b> Lightroom-eksempler, Final Cut-renderfiler og Hugging Face-modeller fortæller nu, om de hentes igen eller genopbygges. Final Cut-renderfiler tæller ikke længere med i den plads, der sikkert kan frigøres.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="fi"><![CDATA[
+<h3>Parannettu</h3>
+<ul>
+<li><b>Valitse tyhjennettävät tiedot useammassa sovelluksessa.</b> Selaimet ja niiden tapaan rakennetut sovellukset (Slack, Discord, Cursor, Notion ja muut) näyttävät nyt, mitä välimuistin vieressä on: offline-tiedot, jotka voit halutessasi poistaa, sekä henkilökohtaiset tiedot – kirjautumiset, historian ja sivustojen tallennustilan – kokoineen ja merkinnällä ”Ei poisteta koskaan”. Firefox ja Thunderbird näyttävät sivustotiedot ja sähköpostin samalla tavalla. Sama valinta näkyy kansioille kohteessa ~/Library/Caches ja App Storen sovelluksille.</li>
+<li><b>Kansiot, joita Swabbie ei vielä tunne.</b> Jos tuntematon sovellus pitää kansiota, jonka nimi on kuin välimuistilla, se pysyy luettelossa kokoineen, mutta se tyhjennetään vain, jos valitset sen, eikä yhden painalluksen siivous koskaan ota sitä.</li>
+<li><b>Selkeämmät vahvistukset.</b> Lightroomin esikatselut, Final Cutin renderöintitiedostot ja Hugging Facen mallit kertovat nyt, ladataanko ne uudelleen vai luodaanko ne uudelleen. Final Cutin renderöintitiedostoja ei enää lasketa tilaan, jonka voi vapauttaa turvallisesti.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="nb"><![CDATA[
+<h3>Forbedret</h3>
+<ul>
+<li><b>Velg hva som skal tømmes i flere apper.</b> Nettlesere og apper som er bygget på samme måte (Slack, Discord, Cursor, Notion og andre), viser nå hva som ligger ved siden av bufferen: frakoblede data du kan slette hvis du vil, og personlige data – pålogginger, logg, nettstedslagring – med størrelse og merket «Slettes aldri». Firefox og Thunderbird viser nettstedsdata og e-post på samme måte. Det samme valget vises for mapper i ~/Library/Caches og apper fra App Store.</li>
+<li><b>Mapper Swabbie ikke kjenner ennå.</b> Hvis en ukjent app har en mappe som heter som en buffer, blir den stående i listen med størrelsen sin, men tømmes bare hvis du huker den av, og opprydding med ett klikk tar den aldri.</li>
+<li><b>Tydeligere bekreftelser.</b> Forhåndsvisninger i Lightroom, gjengivelsesfiler i Final Cut og modeller fra Hugging Face forteller nå om de lastes ned igjen eller bygges på nytt. Gjengivelsesfiler i Final Cut regnes ikke lenger med i plassen som trygt kan frigjøres.</li>
+</ul>
+      ]]></description>
+      <swabbie:dmg url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.4.0/Swabbie-2.4.0.dmg" length="15039564"/>
+      <enclosure url="https://github.com/swabbie-app/swabbie-releases/releases/download/macos-2.4.0/Swabbie-2.4.0.zip" length="14107689" type="application/octet-stream"
+                 sparkle:edSignature="GaNbc7H+bBZtMYuuvaE6f99of8SaqLKR7IwrtnTiOEYqEzKH9BMPqmUDnjs46e+q6UFxr4YEat4R3a0VJREACA=="/>
+    </item>
+    <item>
       <title>Swabbie 2.3.4</title>
       <pubDate>Wed, 09 Dec 2026 15:05:17 GMT</pubDate>
       <sparkle:version>13</sparkle:version>

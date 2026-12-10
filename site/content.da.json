@@ -83,8 +83,8 @@
       "text": "”Søg efter opdateringer…” ligger lige i menuen. En ny version installeres med et par klik og kun med dit samtykke."
     },
     "privacy": {
-      "title": "Alt bliver på din Mac",
-      "text": "Ingen tilmelding, ingen reklamer, ingen dataindsamling."
+      "title": "Virker uden internet",
+      "text": "Ingen statistik, ingen telemetri, ingen reklamer. Den går kun online for at søge efter opdateringer og tjekke dit køb."
     }
   },
   "pricing": {

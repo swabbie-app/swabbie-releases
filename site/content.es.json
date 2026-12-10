@@ -83,8 +83,8 @@
       "text": "«Buscar actualizaciones» está en el propio menú. La nueva versión se instala en un par de clics, y solo si tú quieres."
     },
     "privacy": {
-      "title": "Todo se queda en tu Mac",
-      "text": "Sin registro, sin anuncios, sin recogida de datos."
+      "title": "Funciona sin internet",
+      "text": "Sin estadísticas, sin telemetría, sin anuncios. Solo se conecta para buscar actualizaciones y comprobar tu compra."
     }
   },
   "pricing": {

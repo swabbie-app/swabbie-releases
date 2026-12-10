@@ -83,8 +83,8 @@
       "text": "« Rechercher les mises à jour » se trouve dans le menu. Une nouvelle version s’installe en quelques clics, et seulement avec votre accord."
     },
     "privacy": {
-      "title": "Tout reste sur votre Mac",
-      "text": "Ni inscription, ni publicité, ni collecte de données."
+      "title": "Fonctionne sans Internet",
+      "text": "Ni statistiques, ni télémétrie, ni publicité. Il ne se connecte que pour vérifier les mises à jour et votre achat."
     }
   },
   "pricing": {

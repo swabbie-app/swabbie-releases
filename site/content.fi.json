@@ -83,8 +83,8 @@
       "text": "”Tarkista päivitykset” löytyy suoraan valikosta. Uusi versio asentuu parilla klikkauksella ja vain luvallasi."
     },
     "privacy": {
-      "title": "Kaikki pysyy Macillasi",
-      "text": "Ei rekisteröitymistä, ei mainoksia, ei tiedonkeruuta."
+      "title": "Toimii ilman internetiä",
+      "text": "Ei tilastoja, ei telemetriaa, ei mainoksia. Se muodostaa verkkoyhteyden vain tarkistaakseen päivitykset ja ostoksesi."
     }
   },
   "pricing": {

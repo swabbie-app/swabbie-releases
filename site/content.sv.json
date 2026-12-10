@@ -83,8 +83,8 @@
       "text": "”Sök efter uppdateringar…” finns direkt i menyn. En ny version installeras med ett par klick, och bara om du godkänner det."
     },
     "privacy": {
-      "title": "Allt stannar på din Mac",
-      "text": "Ingen registrering, ingen reklam, ingen datainsamling."
+      "title": "Fungerar utan internet",
+      "text": "Ingen statistik, ingen telemetri, ingen reklam. Den går bara ut på nätet för att söka efter uppdateringar och kontrollera ditt köp."
     }
   },
   "pricing": {
